@@ -12,4 +12,4 @@ Utiliser un serveur HTTP (Live Server sur VS Code, ou `npx serve`).
 
 ## Dépôt Git
 
-Lien GitHub : **À COMPLÉTER** (dépôt privé jusqu'à la date d'échéance)
+Lien GitHub : https://github.com/Raphal6974/rl-movie (dépôt privé jusqu'à la date de publication)
