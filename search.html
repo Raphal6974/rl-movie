@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RL Movie - Rechercher un film</title>
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="CSS/search.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>RL Movie</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="search.html">Rechercher un film</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Rechercher un film</h2>
+
+        <form id="search-form">
+            <label for="search-input">Nom du film :</label>
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Nom du film..."
+                autocomplete="off"
+            >
+
+            <button type="submit">Rechercher</button>
+        </form>
+
+        <section>
+            <h2>Résultats</h2>
+
+            <p id="status" role="status"></p>
+
+            <div id="results" class="film-list"></div>
+
+            <button id="load-more" hidden>
+                Charger plus de résultats
+            </button>
+        </section>
+
+    </main>
+
+    <script src="JS/common.js"></script>
+    <script src="JS/search.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+form {
+    margin: 20px 0;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+@media (min-width: 700px) {
+    input {
+        max-width: 400px;
+    }
+}
+
+form button {
+    display: inline-block;
+    margin: 10px 0 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
