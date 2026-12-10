@@ -1,0 +1,119 @@
+/* Styles communs aux pages */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 4px 0;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+a:focus,
+button:focus,
+input:focus {
+    outline: 3px solid #1a73e8;
+}
+
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 24px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+.film-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.film-card {
+    display: block;
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #222;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.film-card:hover {
+    background-color: #ddd;
+}
+
+.film-card img {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.film-card h3 {
+    margin: 0 0 5px;
+    font-size: 1rem;
+}
+
+.film-card p {
+    margin: 0 0 5px;
+}
+
+.film-card span {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+@media (min-width: 700px) {
+    .film-list {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .film-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
